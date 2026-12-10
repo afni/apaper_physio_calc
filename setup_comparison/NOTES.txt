@@ -1,0 +1,3 @@
+Scripts for creating various sets of regressors to derive from physio
+data, which will then be used within afni_proc.py to compare their
+effects.

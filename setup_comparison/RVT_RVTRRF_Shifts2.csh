@@ -62,7 +62,7 @@ CopyToProcDirectory $BASE_DIR \
                     $INPUT_FILE_NAME
 
 # RVT with steps [0,20] in increments of 5 
-set OUTPUT_DIR = RVTshift0_20_5
+OUTPUT_DIR=RVTshift0_20_5
 if [[ ! -d "$DIR" ]]; then
     rm -rf $OUTPUT_DIR
 fi
@@ -88,7 +88,7 @@ CopyToProcDirectory $BASE_DIR \
                     $INPUT_FILE_NAME
 
 # RVT with steps [-10,10] in increments of 5 
-set OUTPUT_DIR = RVTshiftm10_10_5
+OUTPUT_DIR=RVTshiftm10_10_5
 if [[ ! -d "$DIR" ]]; then
     rm -rf $OUTPUT_DIR
 fi
@@ -139,7 +139,7 @@ CopyToProcDirectory $BASE_DIR \
                     $INPUT_FILE_NAME
 
 # RVTRRF with steps [0,20] in increments of 5 
-set OUTPUT_DIR = RVTRRFshift0_20_5
+OUTPUT_DIR=RVTRRFshift0_20_5
 if [[ ! -d "$DIR" ]]; then
     rm -rf $OUTPUT_DIR
 fi
@@ -165,7 +165,7 @@ CopyToProcDirectory $BASE_DIR \
                     $INPUT_FILE_NAME
 
 # RVTRRF with steps [-10,10] in increments of 5 
-set OUTPUT_DIR = RVTRRFshiftm10_10_5
+OUTPUT_DIR=RVTRRFshiftm10_10_5
 if [[ ! -d "$DIR" ]]; then
     rm -rf $OUTPUT_DIR
 fi

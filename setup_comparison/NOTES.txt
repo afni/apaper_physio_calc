@@ -1,3 +1,31 @@
 Scripts for creating various sets of regressors to derive from physio
 data, which will then be used within afni_proc.py to compare their
 effects.
+
+@RVT_RVTRRF_Shifts: bash file run from $HOME/retroicor.  Runs physio_calc.py for the multi-echo data, physio_calc.py was run with the following options.
+- Retroicor only
+- Retroicor+RVT with temporal steps in the range [-10,10]s in increments of 5s 
+- Retroicor+RVT with temporal steps in the range [0,20]s in increments of 5s 
+- Retroicor+RVTRRF with temporal steps in the range [-10,10]s in increments of 5s 
+- Retroicor+RVTRRF with temporal steps in the range [0,20]s in increments of 5s 
+- Retroicor+HRCRF
+After each run, the script creates a directory structure into which the physio_cal.py .1D regression output is copied s.t. the multi-echo data is processed, 
+by afni_proc.py, to produce corrected volumes.
+
+RVT_RVTRRF_Shifts2.sh: bash file run from $HOME/retroicor. Runs physio_calc.py for the multi-echo data, physio_calc.py was run with the following options.
+- RVT with no temporal shifts
+- RVT with temporal steps in the range [-10,10]s in increments of 5s 
+- RVT with temporal steps in the range [0,20]s in increments of 5s 
+- RVTRRF with no temporal shifts
+- RVTRRF with temporal steps in the range [-10,10]s in increments of 5s 
+- RVTRRF with temporal steps in the range [0,20]s in increments of 5s
+After each run, the script creates a directory structure into which the physio_cal.py .1D regression output is copied s.t. the multi-echo data is processed, 
+by afni_proc.py, to produce corrected volumes.
+
+makeRatioVolumes.sh: bash file run from $HOME/retroicor/BadRegions/Correction.  Examine the effects of identifying, and correcting, bad regions, in the 
+cardiac and respiratory time series, using the LECW and Mahalanobis algorithms.  Uses 3dcalc to make the folloing difference volumes
+- LECW corrected versus uncorrected
+- Mahalanobis corrected versus uncorrected
+- LECW corrected versus Mahalanobis corrected
+
+RVTcomparisons.sh
